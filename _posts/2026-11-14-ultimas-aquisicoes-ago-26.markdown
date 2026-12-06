@@ -7,7 +7,7 @@ session: Colecionando Games // Coleção Pessoal
 categories: games colecionando
 tags:
   [
-    pc, cd-rom, jogos-brasileiros, ps3,
+    pc, cd-rom, jogos-brasileiros, ps3, ps2,
     quadrinhos, big-box, sonic, mario,
     categoria-colecao-pessoal, serie-colecionando-games,
   ]
