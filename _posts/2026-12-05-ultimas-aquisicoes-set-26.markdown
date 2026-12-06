@@ -113,6 +113,18 @@ Eu não sei muito bem a origem deste quebra-cabeça de 150 peças do **Halo 5**,
 
 Essa edição com *artbook* também saiu para PlayStation 3, Xbox 360 e Xbox One.
 
+## Sombras da Guerra - Edição Prata
+
+##### PlayStation 4
+
+Outra exclusividade brasileira: a edição prata do jogo **Terra-média: Sombras da Guerra** inclui um "anel de poder" banhado a prata, mapa de Mordor de 52x37 cm em tecido e alguns conteúdos digitais. É uma edição bem legal e chatinha de encontrar! 
+
+No Brasil, além dessa, tivemos outra edição exclusiva deste jogo, um pouco mais simples, que incluia apenas o mapa de Mordor em tecido.
+
+{% include image.html full="true" 
+  url="/imgs/posts/colecao/31_aquisicoes_set26/sombras-da-guerra-edicao-prata-ps4.jpg"
+  description="Achado no OLX - Foto: Acervo pessoal" %}
+
 ## RGB - Retro Games Brasil 1 e 2
 
 ##### Revistas
