@@ -54,7 +54,7 @@ Esse jogo costuma ser difícil de encontrar por um preço baixo. Porém, conside
 
 {% include image.html full="true" 
   url="/imgs/posts/colecao/31_aquisicoes_set26/carros-3-ps3.jpg"
-  description="Encontrei no Mercado Livre - Foto: Acervo pessoal" %}
+  description="Encontrei no Enjoei - Foto: Acervo pessoal" %}
 
 ## CD-ROMs infantis
 
@@ -105,11 +105,11 @@ Eu não sei muito bem a origem deste quebra-cabeça de 150 peças do **Halo 5**,
 
 {% include image.html full="true" 
   url="/imgs/posts/colecao/31_aquisicoes_set26/resident-evil-revelations-2-ps4.jpg"
-  description="Encontrei no Mercado Livre - Foto: Acervo pessoal" %}
+  description="Encontrei no Enjoei - Foto: Acervo pessoal" %}
 
 {% include image.html full="true" 
   url="/imgs/posts/colecao/31_aquisicoes_set26/resident-evil-revelations-2-ps4-dentro.jpg"
-  description="Encontrei no Mercado Livre - Foto: Acervo pessoal" %}
+  description="Encontrei no Enjoei - Foto: Acervo pessoal" %}
 
 Essa edição com *artbook* também saiu para PlayStation 3, Xbox 360 e Xbox One.
 
@@ -121,7 +121,7 @@ Nascida em maio no [Fórum RGB - Retro Games Brasil](https://retrogamesbrasil.ne
 
 {% include image.html full="true" 
   url="/imgs/posts/colecao/31_aquisicoes_set26/revistas-rgb.jpg"
-  description="Encontrei no Mercado Livre - Foto: Acervo pessoal" %}
+  description="Comprei na loja Final Frame - Foto: Acervo pessoal" %}
 
 E para fechar, a edição número 2 traz uma matéria com a lista completa dos jogos de PlayStation 2 que foram lançados oficialmente no Brasil. Por coincidência...
 
@@ -133,7 +133,7 @@ Encontrei uma cópia nacional do **Twisted Metal: Head-on** lançada pela própr
 
 {% include image.html full="true" 
   url="/imgs/posts/colecao/31_aquisicoes_set26/twisted-metal-head-on-ps2.jpg"
-  description="Encontrei no Mercado Livre - Foto: Acervo pessoal" %}
+  description="Encontrado no Enjoei - Foto: Acervo pessoal" %}
 
 ---
 E é isso: estas foram as aquisições do mês! Qual você mais curtiu? Como está a coleção por aí? Comprando muito? Parada? Vendendo tudo? Gosta desse tipo de conteúdo também? O que acha do formato? Comente aí! 😉
